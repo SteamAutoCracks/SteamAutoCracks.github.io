@@ -38,7 +38,6 @@ description: SteamAutoCrack Config.json Configuration Introduction
     "KeepStub": false,
     "Realign": false,
     "ReCalcChecksum": false,
-    "UseExperimentalFeatures": false,
     "SteamAPICheckBypassMode": 0,
     "SteamAPICheckBypassDLL": 0,
     "SteamAPICheckBypassNthTime": [1]
@@ -65,6 +64,7 @@ description: SteamAutoCrack Config.json Configuration Introduction
   },
   "EnableDebugLog": false,
   "LogToFile": false,
+  "Language": "en-US",
   "GitHubToken": "<Your Github Token>"
 }
 ```
@@ -83,6 +83,7 @@ GenCrackOnlyConfigs      | Object  | `Generate Crack Only Files`
 ProcessConfigs           | Object  | Select processes to process
 EnableDebugLog           | Boolean | Output debug log as log.log (GUI Only)
 LogToFile                | Boolean | Output log to file (GUI Only)
+Language                  | String  | UI language code (e.g. `"en-US"`, `"zh-CN"`, `"ja-JP"`). Supports: `"en-US", "zh-CN", "zh-TW", "ar", "bg-BG", "cs-CZ", "da-DK", "nl-NL", "fi-FI", "fr-FR", "de-DE", "el-GR", "hu-HU", "it-IT", "ja-JP", "ko-KR", "nb-NO", "pl-PL", "pt-PT", "pt-BR", "ro-RO", "ru-RU", "es-ES", "es-419", "sv-SE", "th-TH", "tr-TR", "uk-UA", "vi-VN"`. Legacy numeric values are ignored and fall back to the system language.
 GitHubToken              | String  | `GitHub Token` for updating Goldberg Steam Emulator
 
 ### EMUApplyConfigs
@@ -118,7 +119,6 @@ KeepBind|Boolean| `Keep Bind Section`
 KeepStub|Boolean| `Keep DOS Stub Data`
 Realign|Boolean| `Realign Sections`
 ReCalcChecksum|Boolean| `Recalculate File Checksum`
-UseExperimentalFeatures|Boolean| `Use Experimental Features`
 SteamAPICheckBypassMode|Number(Enum)| `SteamAPICheckBypass Mode` 0-3 in following order: `"Disabled,Enable All Time,Enable Only Nth Time,Enable Only Not Nth Time"`
 SteamAPICheckBypassDLL|Number(Enum)| `SteamAPICheckBypass DLL` 0-2 in following order: `"winmm.dll,version.dll,winhttp.dll"`
 SteamAPICheckBypassNthTime|Int64| The List of Nth Time when use `Enable Only Nth Time` and `Enable Only Not Nth Time` mode.

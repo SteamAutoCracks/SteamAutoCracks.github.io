@@ -10,7 +10,7 @@ description: Documents for SteamAutoCrack
 
 * Steam Auto Crack is a tool designed to automatically bypass Steam DRM protection for games.  
 
-* This tool enables Steam DRM-protected games to run without requiring Steam, provided you have clean Steam game files. It is developed in C# and supports .NET 8.0.  
+* This tool enables Steam DRM-protected games to run without requiring Steam, provided you have clean Steam game files. It is developed in C# and supports .NET 10.0.  
 
 # Features  
 

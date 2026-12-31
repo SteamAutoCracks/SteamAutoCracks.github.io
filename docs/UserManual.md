@@ -41,10 +41,11 @@ description: SteamAutoCrack User Manual
 * You have to choose one of them to generate game info completely
 * Get a Steam Web API Key require a Steam account with 5$ spent on Steam, but you can get a Steam Web API Access Token without it.
 * You can get your Steam Web API Key from [Steam Web API Key](https://steamcommunity.com/dev/apikey).
-* You can get your Steam Web API Access Token for following steps:
-  1. Login into [Steam](https://store.steampowered.com) in your browser.
-  2. Access [https://store.steampowered.com/pointssummary/ajaxgetasyncconfig](https://store.steampowered.com/pointssummary/ajaxgetasyncconfig) on your browser.
-  3. Response will like this `{"success":1,"data":{"webapi_token":"eyAidHlxxxxx"}}`, the value of `webapi_token` is your Steam Web API Access Token (The `eyAidHlxxxxx` field).
+* You can get your Steam Web API Access Token using the following steps:
+  1. Login into [Steam](https://store.steampowered.com/) in your browser.
+  2. In the browser's developer tools, copy the value of that site's `steamLoginSecure` cookie. (You can paste the full cookie value directly — SteamAutoCrack will automatically extract the Access Token after `%7C%7C` / `||`.)
+  3. Change the `Steam Web API Key` mode to `Steam Web API Access Token` and fill in your Access Token.
+  4. **WARNING: DO NOT SHARE your Access Token with others! Doing so will result in your account being STOLEN.**
 
 ### Use Steam Web App List
 
@@ -116,10 +117,6 @@ description: SteamAutoCrack User Manual
 ### Keep Bind Section
 
 * Keep .bind Section after unpack, required if unpacked executable won't run.
-
-### Use Experimental Features
-
-* Required if unpacked executable won't run.
 
 ### Realign Sections
 
